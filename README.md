@@ -1,44 +1,62 @@
 # Hi, I'm Thondapu Vivek Chowdary (Sunny) 👋
 
-🎓 B.Tech CSE, SRM University AP (Batch 2027) | CGPA: 7.95
+🎓 B.Tech CSE @ SRM University AP (Batch 2027) · CGPA 7.95
 🚀 Actively looking for **SDE Internship / Entry-Level SDE roles**
-💻 Full-stack developer — MERN stack, AI integrations, real-time systems
+💻 Full-stack developer — MERN + Next.js, AI integrations, real-time systems
+🔬 Published IEEE conference paper author (ICoECIT 2026)
 
-📫 [LinkedIn](https://www.linkedin.com/in/vivek-chowdary-195428291/) • [GitHub](https://github.com/vivekchowdarythondapu)
+📫 [Portfolio](https://ai-portfolio-iota-three.vercel.app) • [LinkedIn](https://www.linkedin.com/in/vivek-chowdary-195428291/) • [Email](mailto:vivekchowdarythondapu@gmail.com)
 
 ---
 
 ## 🔨 Featured Projects
 
+### 🔬 [Quantum Aggregate Signature for VANET](https://github.com/vivekchowdarythondapu/quantum-vanet)
+Reproduced a 2025 research paper — then turned it into **original cryptanalysis**.
+- **Stack:** Python, NumPy, pytest, Scyther, OMNeT++, C++
+- **Highlights:** 36-test pytest suite · **17/17 Scyther claims verified** · found + repaired an attack in the *authors' own model* · uncovered a **public-forgery weakness in the published scheme** and proposed a hardened fix · OMNeT++ evaluation with 46 vehicles, zero message loss
+
 ### 🤖 [AI Code Reviewer](https://github.com/vivekchowdarythondapu/ai-code-reviewer)
 Full-stack AI-powered code review platform.
 - **Stack:** MERN, Groq LLaMA 3.3 70B, Monaco Editor, Socket.IO, Piston API
-- **Features:** JWT auth + OTP verification, real-time team review mode, AI-driven code optimization with side-by-side diff, analytics dashboard (Recharts)
-- **Live:** Deployed on Vercel (frontend) + Render (backend)
+- **Features:** JWT auth + OTP verification, real-time team review mode, AI-driven optimization with side-by-side diff, analytics dashboard (Recharts)
+- **Live:** [ai-code-reviewer-flax-sigma.vercel.app](https://ai-code-reviewer-flax-sigma.vercel.app)
 
 ### 🔍 [Smart Campus Lost & Found Portal](https://github.com/vivekchowdarythondapu/campus-lost-found)
 AI-matching platform built for SRM AP students to report and recover lost items.
-- **Stack:** MERN, Cloudinary, Socket.IO, Recharts, QR codes
-- **Features:** Cosine-similarity AI matching engine, real-time chat, admin dashboard, live analytics
-- **Live:** [campus-lost-found-gamma.vercel.app](https://campus-lost-found-gamma.vercel.app)
+- **Stack:** MERN, Cloudinary, Socket.IO, JWT, Recharts
+- **Features:** cosine-similarity matching engine (80%+ match rate), real-time chat for handovers, admin dashboard, live analytics
+- **Live:** [campus-lost-found-gamma.vercel.app](https://campus-lost-found-gamma.vercel.app/)
+
+### 📇 [ClientSync](https://github.com/vivekchowdarythondapu/clientsync)
+Client-management system — clients, projects, invoices & payments in one place.
+- **Stack:** React, Vite, Node.js, Express, Tailwind CSS
+- **Highlights:** 5+ RESTful APIs (full CRUD) + analytics endpoints, responsive across phone/tablet/desktop
+
+### 🌐 [AI Portfolio & Gemini Chat Assistant](https://github.com/vivekchowdarythondapu/ai-portfolio)
+My portfolio with a built-in AI assistant that answers questions about my work.
+- **Stack:** Next.js, FastAPI, Gemini API, Tailwind CSS
+- **Highlights:** custom 3D/scroll animations, OG share card, sitemap/robots SEO, friendly AI fallback (never a raw error)
+- **Live:** [ai-portfolio-iota-three.vercel.app](https://ai-portfolio-iota-three.vercel.app)
 
 ---
 
 ## 🧠 Skills
 
-**Languages:** python, C++, JavaScript
-**Frontend:** React, Tailwind CSS, Monaco Editor
-**Backend:** Node.js, Express, REST APIs, Socket.IO
-**Databases:** MongoDB, PostgreSQL
+**Languages:** C++, Python, JavaScript, Java
+**Frontend:** React, Next.js, Tailwind CSS
+**Backend:** Node.js, Express, MERN, REST APIs, Socket.IO
+**Databases:** MongoDB, MySQL
 **ML/Data:** NumPy, Pandas, Scikit-learn, Matplotlib
-**Tools/Cloud:** Cloudinary, Vercel, Render, Git, CI/CD
+**Tools:** Git, GitHub, VS Code, Postman, Vercel, Render
 
 ---
 
 ## 📜 Certifications & Publications
-- ☕ Java SE 17 Certified
+- ☕ Oracle Certified Professional: Java SE 17 Developer
 - 🍃 MongoDB Certified Associate Developer
-- 📄 IEEE ICOECIT 2025 — *Heart Stroke Prediction using Machine Learning*
+- 📄 IEEE ICoECIT 2026 — *X-Stroke: An Explainable AI-Using ML Model for Heart Stroke Prediction* (IEEE Xplore, Record #68303)
+- 🏆 CODE4HER Mini Hackathon — Winner (₹3,000, GDG on Campus SRM AP)
 
 ---
 
